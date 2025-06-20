@@ -9,7 +9,7 @@
 | More| Comming soon!!!|
 
 ## Explanation and usage scenarios
-### [`better_input_fields.js`](https://github.com/Ivole32/userscripts/blob/main/better_input_fields.js):
+### [`better_input_fields.js`](https://github.com/Ivole32/userscripts/blob/main/better_input_fields.js)
 [`better_input_fields.js`](https://github.com/Ivole32/userscripts/blob/main/better_input_fields.js) makes registration forms much easier to use.
 
 As someone who spends a lot of time online, I often run into frustrating forms — especially long registration forms where it’s unclear whether fields are optional or what rules apply to things like passwords. That’s where [`better_input_fields.js`](https://github.com/Ivole32/userscripts/blob/main/better_input_fields.js) comes in.
@@ -19,7 +19,7 @@ This script improves the user experience by automatically enhancing input fields
 ![Autoscroll](https://github.com/ivole32/userscripts/raw/main/Wiki/input_fields.png)
 
 
-### [`auto_scroll.js`](https://github.com/Ivole32/userscripts/blob/main/auto_scroll.js):
+### [`auto_scroll.js`](https://github.com/Ivole32/userscripts/blob/main/auto_scroll.js)
 Especially when reading long articles or news pages on a computer, constantly holding and scrolling the mouse becomes tedious.
 
 [`auto_scroll.js`](https://github.com/Ivole32/userscripts/blob/main/auto_scroll.js) solves this problem. It lets you scroll automatically using a floating menu that adapts to the website's design and layout. You can easily control the scroll speed and direction in real time — making it perfect for relaxed reading or passive monitoring.
