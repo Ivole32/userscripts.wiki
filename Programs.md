@@ -23,4 +23,4 @@ Especially when reading long articles or news pages on a computer, constantly ho
 
 With its smooth motion, clean UI, and responsive controls, [`auto_scroll.js`](https://github.com/Ivole32/userscripts/blob/main/auto_scroll.js) makes reading long content on a computer easier, more enjoyable, and hands-free.
 
-![Example](Wiki/autoscroll.png)
+![AutoScroll Example](https://github.com/ivole32/userscripts/wiki/autoscroll.png)
