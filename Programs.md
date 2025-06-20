@@ -16,6 +16,9 @@ As someone who spends a lot of time online, I often run into frustrating forms �
 
 This script improves the user experience by automatically enhancing input fields with helpful, readable hints. Each text field clearly shows whether it’s optional, what type of input is expected, and any requirements (like password strength or formatting). It’s a simple way to make forms more intuitive and less annoying — for users and developers alike.
 
+![Autoscroll](https://github.com/ivole32/userscripts/raw/main/Wiki/input_fields.png)
+
+
 ### [`auto_scroll.js`](https://github.com/Ivole32/userscripts/blob/main/auto_scroll.js):
 Especially when reading long articles or news pages on a computer, constantly holding and scrolling the mouse becomes tedious.
 
