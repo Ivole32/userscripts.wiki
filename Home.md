@@ -1,5 +1,3 @@
-# UserScripts
-
 ## Installation
 
 See on toutorial on [Installation](https://github.com/Ivole32/userscripts/wiki/Installation)
